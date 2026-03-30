@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Housing Help UK — Don't Move Out. Fight Back. Real Options.</title>
+
+<!-- OG TAGS -->
+<meta property="og:title" content="Housing Help UK 🏠 Don't Move Out. Fight Back. Real Options.">
+<meta property="og:description" content="Got a section 21? Landlord breaking the law? Don't panic and don't move out. Here's how to fight it — and win. Free. Real. No bullshit.">
+<meta property="og:image" content="https://smallville1979.github.io/housing-help/preview.png">
+<meta property="og:url" content="https://smallville1979.github.io/housing-help/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Housing Help UK 🏠 Don't Move Out. Fight Back.">
+<meta name="twitter:description" content="Section 21? Don't panic. Don't move. Here's how to fight it and win.">
+<meta name="twitter:image" content="https://smallville1979.github.io/housing-help/preview.png">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Barlow:wght@400;600;700;900&display=swap');
+
+  :root {
+    --black: #0a0a0a;
+    --white: #f5f5f0;
+    --yellow: #FFE600;
+    --red: #FF2D2D;
+    --green: #00C851;
+    --blue: #0099FF;
+    --grey: #1a1a1a;
+    --mid: #2a2a2a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Barlow', sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--blue);
+    color: var(--white);
+    padding: 2rem 1.5rem 1.5rem;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: clamp(2.8rem, 10vw, 5rem);
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    opacity: 0.9;
+  }
+
+  .hero .sub {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    margin-top: 0.25rem;
+  }
+
+  /* URGENT */
+  .urgent {
+    background: var(--red);
+    color: var(--white);
+    text-align: center;
+    padding: 0.75rem 1rem;
+    font-weight: 900;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* TRUE STORY */
+  .true-story {
+    background: #0a1a0a;
+    border-top: 4px solid var(--green);
+    border-bottom: 4px solid var(--green);
+    padding: 2rem 1.5rem;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .true-story .label {
+    font-size: 0.7rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 0.5rem;
+  }
+
+  .true-story h2 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    color: var(--white);
+    margin-bottom: 1rem;
+  }
+
+  .quote {
+    background: #1a2a1a;
+    border-left: 4px solid var(--green);
+    border-radius: 8px;
+    padding: 1.25rem;
+    font-size: 1.05rem;
+    color: var(--white);
+    font-weight: 600;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .quote-attr {
+    font-size: 0.85rem;
+    color: var(--green);
+    font-weight: 900;
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 2rem 1.5rem;
+    border-bottom: 1px solid #222;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--yellow);
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+  }
+
+  p { color: #bbb; margin-bottom: 1rem; font-size: 1rem; }
+  strong { color: var(--white); }
+
+  /* CARDS */
+  .card {
+    background: var(--grey);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--yellow);
+  }
+
+  .card.red { border-left-color: var(--red); }
+  .card.green { border-left-color: var(--green); }
+  .card.blue { border-left-color: var(--blue); }
+
+  .card h3 {
+    font-size: 1.05rem;
+    font-weight: 900;
+    margin-bottom: 0.35rem;
+  }
+
+  .card p { font-size: 0.92rem; margin-bottom: 0.75rem; }
+
+  /* SCRIPT BOX */
+  .script {
+    background: var(--mid);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    color: var(--yellow);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+  }
+
+  /* STEPS */
+  .step {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    align-items: flex-start;
+  }
+
+  .step-num {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 2rem;
+    color: var(--yellow);
+    line-height: 1;
+    min-width: 2rem;
+  }
+
+  .step-content h3 {
+    font-weight: 900;
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+    color: var(--white);
+  }
+
+  .step-content p { font-size: 0.9rem; margin: 0 0 0.4rem; color: #aaa; }
+
+  /* WARNING */
+  .warning-box {
+    background: #1a0000;
+    border: 2px solid var(--red);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .warning-box h3 { color: var(--red); font-size: 1.1rem; font-weight: 900; margin-bottom: 0.5rem; }
+  .warning-box p { font-size: 0.92rem; margin: 0; }
+
+  /* BUTTONS */
+  .btn {
+    display: inline-block;
+    padding: 0.65rem 1.3rem;
+    border-radius: 8px;
+    font-weight: 900;
+    font-size: 0.9rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: transform 0.1s;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-yellow { background: var(--yellow); color: var(--black); }
+  .btn-red { background: var(--red); color: var(--white); }
+  .btn-green { background: var(--green); color: var(--black); }
+  .btn-blue { background: var(--blue); color: var(--white); }
+  .btn-grey { background: var(--mid); color: var(--white); border: 1px solid #444; }
+
+  /* DIVIDER */
+  .divider {
+    height: 4px;
+    background: linear-gradient(90deg, var(--blue), var(--green));
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  /* FOOTER */
+  .footer-links {
+    background: var(--grey);
+    padding: 2rem 1.5rem;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .footer-links h2 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .link-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .link-card {
+    background: var(--mid);
+    border-radius: 10px;
+    padding: 1rem;
+    text-decoration: none;
+    color: var(--white);
+    border: 1px solid #333;
+    transition: border-color 0.15s;
+  }
+
+  .link-card:hover { border-color: var(--yellow); }
+  .link-card .emoji { font-size: 1.4rem; display: block; margin-bottom: 0.3rem; }
+  .link-card strong { font-size: 0.85rem; font-weight: 900; display: block; }
+  .link-card span { font-size: 0.75rem; color: #888; }
+
+  @media (max-width: 420px) {
+    .link-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🏠 DON'T MOVE OUT.</h1>
+  <p>Got a section 21? Landlord being a nightmare?</p>
+  <p>You have more rights than they told you. Use them.</p>
+  <p class="sub">UK only — free advice, no bullshit, no lawyers needed</p>
+</div>
+
+<div class="urgent">🚨 DO NOT MOVE OUT UNTIL YOU LEGALLY HAVE TO — READ THIS FIRST</div>
+
+<!-- TRUE STORY -->
+<div class="true-story">
+  <div class="label">✅ True story — it works</div>
+  <h2>SOMEONE FOUGHT THEIR LANDLORD AND WON</h2>
+
+  <div class="quote">
+    "Got a section 21. Stayed put. Used ChatGPT to look up my rights. Landlord hadn't protected my deposit — that's illegal. Went to the police. He wanted to talk pretty quickly after that. We sorted it on my terms."
+    <br><br>
+    <span class="quote-attr">— Tom, Newcastle. Reversed his eviction.</span>
+  </div>
+
+  <p style="color:#aaa; font-size:0.95rem;">That's not a fluke. Landlords break the law constantly because they know most tenants don't know their rights. <strong style="color:var(--green)">You knowing your rights changes everything.</strong></p>
+</div>
+
+<div class="divider"></div>
+
+<!-- SECTION 1: GOT A SECTION 21 -->
+<section>
+  <div class="section-label">📄 Most important</div>
+  <h2>GOT A SECTION 21? DO THIS FIRST.</h2>
+
+  <div class="warning-box">
+    <h3>🚨 DO NOT MOVE OUT IMMEDIATELY</h3>
+    <p>A section 21 notice is not an eviction order. It's a request to leave. Your landlord CANNOT physically remove you. Only a court can do that. You have time. Use it.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <h3>Check if the section 21 is even valid</h3>
+      <p>Most section 21 notices are invalid. Seriously. Check every single one of these:</p>
+      <div style="background:var(--mid); border-radius:8px; padding:1rem; margin-top:0.5rem;">
+        <p style="margin:0 0 0.5rem; font-size:0.9rem; color:var(--white); font-weight:700;">Your landlord CANNOT use section 21 if:</p>
+        <p style="margin:0; font-size:0.88rem; color:#bbb; line-height:2;">
+          ❌ Your deposit wasn't protected in a government scheme<br>
+          ❌ You weren't given a gas safety certificate<br>
+          ❌ You weren't given an energy performance certificate (EPC)<br>
+          ❌ You weren't given the government "How to Rent" guide<br>
+          ❌ Your home has a category 1 hazard (damp, mould, dangerous)<br>
+          ❌ You've complained about repairs in the last 6 months<br>
+          ❌ The notice wasn't served correctly (wrong form, wrong notice period)
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <h3>Check your deposit RIGHT NOW</h3>
+      <p>Your deposit must be in one of these three government schemes. Check if it is:</p>
+      <a href="https://www.depositprotection.com" class="btn btn-blue" style="margin-right:0.5rem; margin-bottom:0.5rem">DPS →</a>
+      <a href="https://www.mydeposits.co.uk" class="btn btn-grey" style="margin-right:0.5rem; margin-bottom:0.5rem">myDeposits →</a>
+      <a href="https://www.tenancydepositscheme.com" class="btn btn-grey" style="margin-bottom:0.5rem">TDS →</a>
+      <p style="margin-top:0.75rem; color:var(--yellow); font-weight:700;">Not protected? That's illegal. Your landlord owes you 1-3x your deposit as compensation AND loses the right to evict you. This is your weapon.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <h3>Tell your council TODAY</h3>
+      <p>Ring your local council and say your tenancy is ending and you have nowhere to go. They have a <strong>legal duty to prevent your homelessness</strong> — but only if you tell them early enough. Don't wait until you're actually homeless.</p>
+      <div class="script">"Hi, I've received a section 21 notice and I have nowhere to go. I need to speak to someone about homelessness prevention please."</div>
+      <a href="https://www.gov.uk/find-local-council" class="btn btn-yellow">FIND YOUR COUNCIL →</a>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-content">
+      <h3>Get Shelter or Citizens Advice involved</h3>
+      <p>Free. Expert. On your side. They've seen every trick landlords pull.</p>
+      <a href="https://england.shelter.org.uk/housing_advice/eviction/section_21_eviction" class="btn btn-green" style="margin-bottom:0.5rem; display:inline-block">SHELTER FREE ADVICE →</a><br>
+      <a href="tel:08001448848" class="btn btn-grey" style="margin-top:0.5rem; display:inline-block">📞 CITIZENS ADVICE: 0800 144 8848</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECTION 2: UC AND RENT -->
+<section>
+  <div class="section-label">💷 Money question</div>
+  <h2>DOES UNIVERSAL CREDIT KEEP PAYING MY RENT?</h2>
+
+  <div class="card green">
+    <h3>Yes — until you actually have to leave ✅</h3>
+    <p>UC housing costs (the housing element) continue while you're still in the property. A section 21 notice does NOT stop your UC housing payments. Keep claiming. Keep paying your rent.</p>
+  </div>
+
+  <div class="card">
+    <h3>What happens if I have to move?</h3>
+    <p>If you become homeless or move into temporary accommodation, tell UC immediately. The housing element adjusts. You don't lose it — it changes to match your new situation.</p>
+    <a href="https://www.gov.uk/universal-credit/housing-costs" class="btn btn-grey">UC HOUSING COSTS EXPLAINED →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECTION 3: LANDLORD BREAKING LAW -->
+<section>
+  <div class="section-label">⚖️ Fight back</div>
+  <h2>IS YOUR LANDLORD BREAKING THE LAW?</h2>
+  <p>Most are. They just count on you not knowing it. Here's what's illegal:</p>
+
+  <div class="card red">
+    <h3>🚨 Illegal eviction — immediate police matter</h3>
+    <p>If your landlord changes the locks, removes your belongings, cuts off utilities, or threatens you to leave — that is a <strong>criminal offence</strong>. Call 999 or 101 immediately. This is not a civil matter. It's a crime.</p>
+  </div>
+
+  <div class="card red">
+    <h3>🚨 Unprotected deposit</h3>
+    <p>Deposit not in a government scheme within 30 days of you paying it = illegal. You're owed 1-3x the deposit amount in compensation. Small claims court. You will win.</p>
+    <a href="https://www.gov.uk/tenancy-deposit-protection" class="btn btn-red">CHECK DEPOSIT PROTECTION →</a>
+  </div>
+
+  <div class="card">
+    <h3>No gas safety certificate</h3>
+    <p>Landlord must give you a valid gas safety certificate every year. No certificate = they can't legally evict you AND they're breaking health and safety law. Report to the Health and Safety Executive.</p>
+    <a href="https://www.hse.gov.uk/gas/domestic/faults.htm" class="btn btn-grey">REPORT TO HSE →</a>
+  </div>
+
+  <div class="card">
+    <h3>Mould, damp, disrepair</h3>
+    <p>Category 1 hazards (serious damp, mould, dangerous electrics, vermin) — your landlord is legally required to fix them. They also can't evict you for 6 months after you complain. Complain in writing. Keep the evidence.</p>
+    <a href="https://www.gov.uk/complain-about-landlord" class="btn btn-grey">COMPLAIN ABOUT YOUR LANDLORD →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECTION 4: ACTUALLY HOMELESS -->
+<section>
+  <div class="section-label">🏚️ Worst case</div>
+  <h2>IF YOU ACTUALLY BECOME HOMELESS</h2>
+
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <h3>Go to your council TODAY — not tomorrow</h3>
+      <p>Turn up in person if possible. Say you are homeless or about to become homeless. They have a legal duty to help. Same day in many cases.</p>
+      <div class="script">"I am homeless and have nowhere to go tonight. I need emergency accommodation please."</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <h3>Shelter emergency helpline</h3>
+      <p>Free. 365 days a year. They know every option in your area.</p>
+      <a href="tel:08088004444" class="btn btn-green">📞 SHELTER: 0808 800 4444</a>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <h3>Salvation Army + local night shelters</h3>
+      <p>Emergency accommodation tonight if you need it. No questions asked.</p>
+      <a href="https://www.salvationarmy.org.uk/homelessness" class="btn btn-grey">SALVATION ARMY →</a>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-content">
+      <h3>Crisis — for single homeless people</h3>
+      <p>Specialist support for single people facing homelessness. Free. Real help.</p>
+      <a href="https://www.crisis.org.uk" class="btn btn-grey">CRISIS.ORG.UK →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- RENTERS RIGHTS ACT BOMBSHELL -->
+<section>
+  <div class="section-label">🚨 Breaking — 1 May 2026</div>
+  <h2>SECTION 21 IS BEING ABOLISHED. IN 31 DAYS.</h2>
+
+  <div class="card green">
+    <h3>🎉 From 1 May 2026 — no-fault evictions are ILLEGAL</h3>
+    <p>The Renters' Rights Act abolishes Section 21 completely. From 1 May 2026 your landlord <strong>cannot evict you without a legal reason</strong>. No more "I just want my property back." They need grounds. This is the biggest change to tenant rights in a generation.</p>
+    <p>If you're fighting a section 21 right now — <strong>you just need to hold on a few more weeks.</strong></p>
+    <a href="https://england.shelter.org.uk/housing_advice/eviction/section_21_eviction" class="btn btn-green">READ YOUR NEW RIGHTS AT SHELTER →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- NEED A ROOM FAST -->
+<section>
+  <div class="section-label">🏠 Need somewhere fast</div>
+  <h2>NEED A ROOM? YOU CAN BE IN ONE TOMORROW.</h2>
+  <p>If you're single and just need somewhere to live — a shared house is the fastest option. SpareRoom has thousands of rooms across the UK. You can message today and move in this week.</p>
+
+  <div class="card green">
+    <h3>SpareRoom — Room in a shared house 🛏️</h3>
+    <p>Biggest room-finding site in the UK. Cheaper than a one-bed flat. Bills often included. Move in within days. Filter by area, price, available now.</p>
+    <a href="https://www.spareroom.co.uk" class="btn btn-green">FIND A ROOM ON SPAREROOM →</a>
+  </div>
+
+  <div class="card">
+    <h3>Rightmove — Filter by cheapest first 🏡</h3>
+    <p>Search your area. Sort by lowest price. Tick "available now." More options than you think if you're flexible on location by a few miles.</p>
+    <a href="https://www.rightmove.co.uk/property-to-rent.html" class="btn btn-grey">SEARCH RIGHTMOVE →</a>
+  </div>
+
+  <div class="card">
+    <h3>OpenRent — Direct from landlords, no agency fees 💷</h3>
+    <p>No letting agent. No admin fees. Direct from the landlord. Often cheaper and faster than going through an agent.</p>
+    <a href="https://www.openrent.co.uk" class="btn btn-grey">SEARCH OPENRENT →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- NO DEPOSIT SCHEMES -->
+<section>
+  <div class="section-label">💰 No deposit needed</div>
+  <h2>CAN'T AFFORD THE DEPOSIT? YOU DON'T NEED ONE.</h2>
+  <p>Most people don't know these exist. Instead of paying 5 weeks rent upfront as a deposit — you pay roughly one week's rent as a fee instead. Legal. Widely accepted. Real.</p>
+
+  <div class="card green">
+    <h3>Zero Deposit Guarantee ✅</h3>
+    <p>Pay one week's rent instead of five. FCA regulated. Works with 79% of major UK estate agents. Move in without the big lump sum.</p>
+    <a href="https://www.zerodeposit.com/tenants" class="btn btn-green">CHECK ZERO DEPOSIT →</a>
+  </div>
+
+  <div class="card">
+    <h3>Reposit — Same idea, slightly different 📋</h3>
+    <p>Pay one week's rent fee instead of a full deposit. Accepted by thousands of landlords and agents including OpenRent.</p>
+    <a href="https://reposit.co.uk" class="btn btn-grey">CHECK REPOSIT →</a>
+  </div>
+
+  <div class="card">
+    <h3>Council deposit guarantee scheme — FREE 🏛️</h3>
+    <p>Your council may have a free deposit bond or guarantee scheme. They literally guarantee your deposit for you — you pay nothing upfront. Ask your council housing team specifically about this. <strong>Most people never ask.</strong></p>
+    <div class="script">"Do you have a rent deposit guarantee or bond scheme I can apply for?"</div>
+    <a href="https://www.gov.uk/find-local-council" class="btn btn-yellow">FIND YOUR COUNCIL →</a>
+  </div>
+
+  <div class="card">
+    <h3>Crisis Help to Rent database 🔍</h3>
+    <p>Crisis runs a national database of local schemes that help with deposits, rent in advance, and finding private rentals. Search by your town or city.</p>
+    <a href="https://www.crisis.org.uk/ending-homelessness/resources-for-practitioners/prs-database/" class="btn btn-grey">SEARCH CRISIS HELP TO RENT →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- HOUSING ASSOCIATIONS -->
+<section>
+  <div class="section-label">🏘️ Long term</div>
+  <h2>HOUSING ASSOCIATIONS — CHEAPER RENT. PROPER SECURITY.</h2>
+  <p>Housing association homes are cheaper than private renting, more secure, and you can't just be chucked out. Most people don't know how to apply. Here's how.</p>
+
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <h3>Apply to your council's housing register</h3>
+      <p>This is the official waiting list for social housing including housing associations. Go to your council website and search "housing register" or "housing waiting list." Apply today — the sooner you're on it the better.</p>
+      <a href="https://www.gov.uk/apply-for-council-housing" class="btn btn-yellow" style="margin-top:0.5rem">APPLY FOR SOCIAL HOUSING →</a>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <h3>Homefinder UK — social housing nationally</h3>
+      <p>If there's nothing near you — Homefinder UK finds social housing across the whole country. Councils and housing associations use it. Anyone in housing need can apply.</p>
+      <a href="https://homefinderuk.org" class="btn btn-grey" style="margin-top:0.5rem">HOMEFINDER UK →</a>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <h3>Check specific housing associations directly</h3>
+      <p>Many housing associations take direct applications alongside the council list. Search "[your town] housing association" and apply to as many as you can.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BRUTAL TRUTH FOR SINGLE MEN -->
+<section>
+  <div class="section-label">💀 Brutal truth</div>
+  <h2>IF YOU'RE A SINGLE MAN YOU'RE AT THE BACK OF EVERY QUEUE.</h2>
+
+  <p>This is the bit nobody says out loud. As a single man with no kids you are <strong>not priority need</strong> for council housing. The system is not built for you. Families, pregnant women, people fleeing domestic abuse — they go first. That's how it works.</p>
+
+  <div class="warning-box">
+    <h3>🚨 The system's dirty secret</h3>
+    <p>Single homeless men are the least likely to get help and the most likely to end up on the street. Not because they deserve it less — because the system has almost no pathway for them unless they know these hacks.</p>
+  </div>
+
+  <div class="card red">
+    <h3>The keyworker hack — this actually works 🔑</h3>
+    <p>If you're homeless or about to be — <strong>get into supported accommodation, rehab, or a mental health service.</strong> Not because you need it. Because once you have a keyworker assigned to you, you suddenly exist in the system. Keyworkers have access to housing pathways single men never find alone.</p>
+    <p>Rehab gets you off the street AND gets you a keyworker AND gets you housed faster than any council waiting list. This is Tom's real-world advice. It works.</p>
+    <a href="https://www.talktofrank.com/get-help" class="btn btn-red">FIND DRUG/ALCOHOL SUPPORT →</a>
+  </div>
+
+  <div class="card">
+    <h3>Get a keyworker another way 🧑‍💼</h3>
+    <p>You don't have to go through rehab. Crisis, Shelter, and local homelessness charities assign keyworkers too. A keyworker is someone in the system who fights for you. Get one.</p>
+    <a href="https://www.crisis.org.uk/get-help/" class="btn btn-grey">CRISIS — GET SUPPORT →</a>
+  </div>
+
+  <div class="card">
+    <h3>Night shelters and hostels — at least you're off the street 🏠</h3>
+    <p>Salvation Army, local YMCA, Emmaus. A hostel address also lets you claim UC and get a bank account. The address matters even if the place isn't permanent.</p>
+    <a href="https://www.salvationarmy.org.uk/homelessness" class="btn btn-grey">SALVATION ARMY →</a>
+    <a href="https://www.ymca.org.uk" class="btn btn-grey" style="margin-left:0.5rem">YMCA →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- HOMELESS BANKING -->
+<section>
+  <div class="section-label">🏦 No address? Still get a bank account</div>
+  <h2>HOMELESS AND NO BANK ACCOUNT? THIS FIXES IT.</h2>
+
+  <p>No bank account = can't claim UC = can't pay rent = can't get housed. It's the trap inside the trap. Here's the way out.</p>
+
+  <div class="card green">
+    <h3>HSBC No Fixed Address Account ✅</h3>
+    <p>No ID. No proof of address needed. A charity caseworker uses their address to open the account for you. Shelter's Breaking the Cycle scheme is expanding to more high-street banks from Spring 2026 — so it's not just HSBC anymore.</p>
+    <div class="script">"I'm homeless and need a bank account. Can you refer me to the HSBC No Fixed Address scheme or Breaking the Cycle programme?"</div>
+    <a href="https://www.hsbc.co.uk/help/money-worries/no-fixed-address/" class="btn btn-green">HSBC NO FIXED ADDRESS →</a>
+  </div>
+
+  <div class="card green">
+    <h3>Now also: Lloyds, NatWest, Barclays, Nationwide, Santander ✅</h3>
+    <p>From Spring 2026 the scheme expands massively. Lloyds, NatWest, Barclays, Nationwide and Santander are all joining the Breaking the Cycle programme. Ask any of them or ask Shelter to refer you.</p>
+    <a href="https://england.shelter.org.uk/professional_resources/no_fixed_address_bank_accounts" class="btn btn-grey">SHELTER BREAKING THE CYCLE →</a>
+  </div>
+
+  <div class="card">
+    <h3>UC without a fixed address — yes you can claim it ✅</h3>
+    <p>You can claim Universal Credit while homeless. Use a hostel address, a friend's address, or a charity address. Citizens Advice can help you set it up correctly.</p>
+    <a href="https://www.gov.uk/universal-credit/eligibility" class="btn btn-grey">UC ELIGIBILITY →</a>
+    <a href="tel:08001448848" class="btn btn-grey" style="margin-left:0.5rem">📞 0800 144 8848</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FOOTER LINKS -->
+<div class="footer-links">
+  <h2>👀 More free help</h2>
+  <div class="link-grid">
+    <a href="https://smallville1979.github.io/emergency/" class="link-card">
+      <span class="emoji">🚨</span>
+      <strong>EMERGENCY</strong>
+      <span>Food, money, energy. Right now.</span>
+    </a>
+    <a href="https://smallville1979.github.io/need-food/" class="link-card">
+      <span class="emoji">🥫</span>
+      <strong>NEED FOOD</strong>
+      <span>Free. No forms. Tonight.</span>
+    </a>
+    <a href="https://smallville1979.github.io/no-loans/" class="link-card">
+      <span class="emoji">🚫</span>
+      <strong>NO LOANS</strong>
+      <span>Every alternative to borrowing.</span>
+    </a>
+    <a href="https://smallville1979.github.io/skintbutsorted/" class="link-card">
+      <span class="emoji">💸</span>
+      <strong>SKINT BUT SORTED</strong>
+      <span>Gov owes ya £1,400. Claim it.</span>
+    </a>
+    <a href="https://smallville1979.github.io/disability-guide/" class="link-card">
+      <span class="emoji">♿</span>
+      <strong>DISABILITY GUIDE</strong>
+      <span>You're owed more than they said.</span>
+    </a>
+    <a href="https://smallville1979.github.io/break-the-cycle/" class="link-card">
+      <span class="emoji">🔄</span>
+      <strong>BREAK THE CYCLE</strong>
+      <span>How the trap works. Way out.</span>
+    </a>
+    <a href="https://smallville1979.github.io/help-now/" class="link-card">
+      <span class="emoji">🆘</span>
+      <strong>HELP NOW</strong>
+      <span>One page. Every answer.</span>
+    </a>
+    <a href="https://smallville1979.github.io/free-banking-dollars/" class="link-card">
+      <span class="emoji">🏦</span>
+      <strong>FREE BANKING CASH</strong>
+      <span>Lloyds £200. Revolut £70.</span>
+    </a>
+  </div>
+
+  <p style="margin-top:1.5rem; font-size:0.85rem; color:#555; text-align:center;">
+    Not in the UK? Search "tenant rights [your country]" — every country has protections.<br>
+    Questions? <a href="mailto:tomthevampireslayer@gmail.com" style="color:#666;">tomthevampireslayer@gmail.com</a>
+  </p>
+</div>
+
+</body>
+</html>
