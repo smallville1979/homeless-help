@@ -292,7 +292,413 @@
 </style>
 </head>
 <body>
+<!-- ============================================================
+     PASTE THIS BLOCK AT THE VERY TOP OF <body> IN homeless-help/index.html
+     BEFORE ALL EXISTING CONTENT
+     ============================================================ -->
 
+<style>
+  /* CRISIS BLOCK STYLES — won't break existing page */
+  #crisis-top {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0a0a0a;
+    color: #f0f0f0;
+  }
+  #crisis-top * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .ct-banner {
+    background: #1a0000;
+    border-bottom: 4px solid #ff1744;
+    padding: 20px 16px;
+    text-align: center;
+  }
+  .ct-banner p {
+    color: #ff6b6b;
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 14px;
+    line-height: 1.3;
+  }
+  .ct-nums {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  .ct-num {
+    display: block;
+    background: #ff1744;
+    color: #fff;
+    font-weight: 900;
+    font-size: 17px;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    letter-spacing: 0.3px;
+  }
+  .ct-num.purple { background: #7b2ff7; }
+  .ct-num.blue { background: #1565c0; }
+
+  .ct-sections {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .ct-section {
+    border-bottom: 1px solid #1e1e1e;
+    padding: 28px 0 20px;
+  }
+
+  .ct-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .ct-label.red { color: #ff1744; }
+  .ct-label.purple { color: #9c27b0; }
+  .ct-label.blue { color: #42a5f5; }
+  .ct-label.green { color: #00c853; }
+  .ct-label.orange { color: #ff6d00; }
+
+  .ct-section h2 {
+    font-size: clamp(20px, 5vw, 26px);
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+  .ct-section .ct-sub {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .ct-card {
+    background: #161616;
+    border: 1px solid #252525;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+  }
+  .ct-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .ct-emoji { font-size: 26px; flex-shrink: 0; margin-top: 2px; }
+  .ct-card h3 { font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+  .ct-card .ct-number {
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 6px;
+  }
+  .ct-card p { font-size: 13px; color: #999; line-height: 1.55; margin-bottom: 12px; }
+
+  .ct-script {
+    background: #0d1a0d;
+    border-left: 3px solid #00c853;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 14px;
+    margin: 8px 0 12px;
+    font-size: 13px;
+    color: #ccc;
+    font-style: italic;
+    line-height: 1.6;
+  }
+  .ct-script strong { color: #00c853; font-style: normal; display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+
+  .ct-btn {
+    display: inline-block;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-top: 4px;
+  }
+  .ct-btn.red { background: #ff1744; color: #fff; }
+  .ct-btn.purple { background: #7b2ff7; color: #fff; }
+  .ct-btn.blue { background: #1565c0; color: #fff; }
+  .ct-btn.green { background: #00c853; color: #000; }
+  .ct-btn.orange { background: #ff6d00; color: #fff; }
+
+  .ct-tip {
+    background: #111;
+    border-left: 3px solid #ff6d00;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #ccc;
+    line-height: 1.6;
+    margin: 12px 0;
+  }
+  .ct-tip strong { color: #ff6d00; }
+
+  .ct-divider {
+    border: none;
+    border-top: 3px solid #ff1744;
+    margin: 0 0 28px;
+  }
+
+  .ct-existing-label {
+    background: #111;
+    border-top: 1px solid #222;
+    padding: 16px;
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+</style>
+
+<div id="crisis-top">
+
+  <!-- RED BANNER — first thing they see -->
+  <div class="ct-banner">
+    <p>🚨 In your car tonight? Fleeing abuse? Homeless right now?<br>Call one of these — they help tonight, not tomorrow.</p>
+    <div class="ct-nums">
+      <a href="tel:08088004444" class="ct-num">📞 Shelter Emergency — 0808 800 4444</a>
+      <a href="tel:08082000247" class="ct-num purple">📞 Domestic Violence — 0808 2000 247</a>
+      <a href="tel:116123" class="ct-num blue">📞 Samaritans 24/7 — 116 123</a>
+    </div>
+  </div>
+
+  <div class="ct-sections">
+
+    <!-- TONIGHT -->
+    <div class="ct-section">
+      <div class="ct-label red">Right Now — Tonight</div>
+      <h2>Already Homeless? Start Here.</h2>
+      <p class="ct-sub">Not tomorrow. Not when the office opens. These work tonight.</p>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🏠</span>
+          <div>
+            <h3>Shelter Emergency Line</h3>
+            <div class="ct-number" style="color:#e53935;">0808 800 4444</div>
+          </div>
+        </div>
+        <p>Free. 365 days a year. They know every emergency option in your area. If you're sleeping rough, in your car, sofa surfing, or fleeing — call this first.</p>
+        <div class="ct-script">
+          <strong>📋 Say exactly this:</strong>
+          "I'm homeless and have nowhere safe to sleep tonight. I need emergency help. Can you tell me what's available in [your town]?"
+        </div>
+        <a href="tel:08088004444" class="ct-btn red">📞 Call Shelter Now</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🚗</span>
+          <div>
+            <h3>Sleeping in Your Car?</h3>
+          </div>
+        </div>
+        <p>You are still legally homeless. You have rights. The council must help you. Park somewhere safe and well-lit — supermarket car parks, 24hr petrol stations, hospital car parks are all options. Then call Shelter in the morning the moment offices open.</p>
+        <div class="ct-tip">
+          <strong>💡 Important:</strong> Tell any service you speak to that you are sleeping in your car. Those exact words change your priority status. Don't minimise it.
+        </div>
+        <div class="ct-script">
+          <strong>📋 Say to the council:</strong>
+          "I am homeless and sleeping in my car. I have nowhere safe to stay. I need to speak to someone about emergency accommodation today."
+        </div>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🌙</span>
+          <div>
+            <h3>Night Shelters — Open Tonight</h3>
+          </div>
+        </div>
+        <p>Most towns have night shelters. Search "[your town] night shelter" or "[your town] emergency homeless shelter." The Salvation Army and local churches run many of them — no questions, no referral, just turn up.</p>
+        <a href="https://www.salvationarmy.org.uk/homelessness" class="ct-btn red" target="_blank" rel="noopener noreferrer">Find Salvation Army →</a>
+        &nbsp;
+        <a href="https://www.crisis.org.uk/get-help/find-help-near-you/" class="ct-btn blue" target="_blank" rel="noopener noreferrer">Crisis near you →</a>
+      </div>
+    </div>
+
+    <!-- DOMESTIC VIOLENCE -->
+    <div class="ct-section">
+      <div class="ct-label purple">Fleeing Abuse</div>
+      <h2>Domestic Violence — You Can Leave Tonight</h2>
+      <p class="ct-sub">You don't have to plan it perfectly. You just have to go.</p>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">💜</span>
+          <div>
+            <h3>Refuge — National DV Helpline</h3>
+            <div class="ct-number" style="color:#9c27b0;">0808 2000 247</div>
+          </div>
+        </div>
+        <p>Free. 24/7. They find emergency refuge beds tonight. You don't need to have reported to police. You don't need evidence. You just need to call.</p>
+        <div class="ct-script">
+          <strong>📋 Say this:</strong>
+          "I need to leave my partner. I'm not safe. Can you help me find somewhere to go tonight?"
+        </div>
+        <a href="tel:08082000247" class="ct-btn purple">📞 Call Refuge Now</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🏛️</span>
+          <div>
+            <h3>Council Emergency — DV Priority</h3>
+          </div>
+        </div>
+        <p>If you're fleeing domestic violence the council has a legal duty to house you as a priority. You don't need proof of the abuse. Your word is enough to start the process. Go in person if you can — don't just call.</p>
+        <div class="ct-script">
+          <strong>📋 Say this at the council:</strong>
+          "I am fleeing domestic abuse and I have nowhere safe to go. I need emergency accommodation. I understand I have priority status under the Housing Act."
+        </div>
+        <a href="https://www.gov.uk/find-local-council" class="ct-btn purple" target="_blank" rel="noopener noreferrer">Find your council →</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">💬</span>
+          <div>
+            <h3>Can't Talk? Text Instead.</h3>
+          </div>
+        </div>
+        <p>If it's not safe to call — text SHOUT to 85258. Or use the Bright Sky app — designed specifically for DV situations, works silently, has a disguise mode.</p>
+        <a href="https://www.hestia.org/brightsky" class="ct-btn purple" target="_blank" rel="noopener noreferrer">Bright Sky App →</a>
+      </div>
+    </div>
+
+    <!-- NO FIXED ADDRESS -->
+    <div class="ct-section">
+      <div class="ct-label blue">No Fixed Address</div>
+      <h2>No Address? You Still Have Rights.</h2>
+      <p class="ct-sub">No fixed address does not mean no help.</p>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🗳️</span>
+          <div><h3>Register to Vote — You Can</h3></div>
+        </div>
+        <p>You can register to vote with no fixed address using a "declaration of local connection." This matters because some services need proof of local connection. Register on GOV.UK — use a local landmark if needed.</p>
+        <a href="https://www.gov.uk/register-to-vote" class="ct-btn blue" target="_blank" rel="noopener noreferrer">Register now →</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">💷</span>
+          <div><h3>Universal Credit — No Address Needed</h3></div>
+        </div>
+        <p>You can claim UC with no fixed address. Use a friend's address, a shelter address, or a foodbank address as your contact address. Don't let not having an address stop you claiming what you're entitled to.</p>
+        <div class="ct-script">
+          <strong>📋 Tell UC:</strong>
+          "I am currently of no fixed abode. I would like to use [address] as my contact address while I find accommodation."
+        </div>
+        <a href="https://www.gov.uk/universal-credit/how-to-claim" class="ct-btn blue" target="_blank" rel="noopener noreferrer">Claim UC →</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🏥</span>
+          <div><h3>GP — You Can Register Without Address</h3></div>
+        </div>
+        <p>GPs must register you even with no fixed address. They cannot legally refuse. Use "no fixed abode" or a shelter address. You still need healthcare.</p>
+        <div class="ct-script">
+          <strong>📋 Say to the GP reception:</strong>
+          "I'm of no fixed abode and would like to register. I understand GPs are required to register patients without a permanent address."
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOD TONIGHT -->
+    <div class="ct-section">
+      <div class="ct-label green">Food Tonight</div>
+      <h2>Eat Tonight — No Referral Needed</h2>
+      <p class="ct-sub">Some of these you can access in the next hour.</p>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🧊</span>
+          <div><h3>Community Fridges — Walk Up, Take Food</h3></div>
+        </div>
+        <p>No referral. No questions. Just walk up and take what you need. 300+ across the UK. Open during the day.</p>
+        <a href="https://www.hubbub.org.uk/the-community-fridge" class="ct-btn green" target="_blank" rel="noopener noreferrer">Find one near you →</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">☕</span>
+          <div><h3>Salvation Army — Free Hot Food</h3></div>
+        </div>
+        <p>Free hot meals at Salvation Army centres. No referral. Walk in. Check opening times for your nearest centre.</p>
+        <a href="https://www.salvationarmy.org.uk/find-us" class="ct-btn green" target="_blank" rel="noopener noreferrer">Find your nearest →</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">📱</span>
+          <div><h3>OLIO — Free Food From Neighbours</h3></div>
+        </div>
+        <p>Download the app. Browse free food near you right now. Works at any hour — people post pickups for morning collection.</p>
+        <a href="https://olioapp.com/en/" class="ct-btn green" target="_blank" rel="noopener noreferrer">Get OLIO →</a>
+      </div>
+    </div>
+
+    <!-- KNOCKED BACK -->
+    <div class="ct-section">
+      <div class="ct-label orange">Knocked Back?</div>
+      <h2>Refused Help? Don't Stop.</h2>
+      <p class="ct-sub">Being refused once is not the end. Here's what to do next.</p>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🏛️</span>
+          <div><h3>Knocked Back from Household Support Fund?</h3></div>
+        </div>
+        <p>If they said no because you're not on a council tax bill — appeal it. Ask specifically for the decision in writing. Then contact Citizens Advice and ask them to advocate for you. Many people get a yes on the second ask.</p>
+        <div class="ct-script">
+          <strong>📋 Say:</strong>
+          "I've been refused Household Support Fund. I'd like the decision in writing and I'd like to understand the appeals process."
+        </div>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">⏱️</span>
+          <div><h3>Crisis Support Taking 14 Days?</h3></div>
+        </div>
+        <p>Escalate. Ring Citizens Advice (0800 144 8848) and tell them you're waiting and currently sleeping in your car. They can often push for an urgent decision. Also ring your local councillor — they have direct lines to council departments.</p>
+        <a href="https://www.citizensadvice.org.uk/local/search/" class="ct-btn orange" target="_blank" rel="noopener noreferrer">Find Citizens Advice →</a>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-card-top">
+          <span class="ct-emoji">🔑</span>
+          <div><h3>Key Worker / Allocated Person</h3></div>
+        </div>
+        <p>If you have a key worker or allocated person — contact them today and tell them you slept in your car. Use those exact words. It changes your priority rating and can unlock support that wasn't available before.</p>
+        <div class="ct-tip">
+          <strong>💡 The exact phrase that works:</strong> "I slept in my car last night." Say it to every service you contact. It is the single most important sentence for getting emergency priority.
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end ct-sections -->
+
+  <!-- HAND OFF TO EXISTING CONTENT -->
+  <div class="ct-existing-label">⬇️ Fighting eviction or section 21? Keep reading below ⬇️</div>
+
+</div><!-- end crisis-top -->
+
+<!-- ============================================================
+     END OF CRISIS BLOCK — existing homeless-help content follows
+     ============================================================ -->
 <!-- HERO -->
 <div class="hero">
   <h1>🏠 DON'T MOVE OUT.</h1>
