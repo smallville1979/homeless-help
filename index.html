@@ -615,7 +615,510 @@
         </div>
       </div>
     </div>
+<!-- ============================================================
+     PASTE THIS BLOCK AFTER THE CRISIS BLOCK IN homeless-help/index.html
+     "STILL ON YOUR PHONE AT 2AM" REALITY SECTION
+     ============================================================ -->
 
+<style>
+  #reality-check {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0a0a0a;
+    color: #f0f0f0;
+  }
+  #reality-check * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .rc-hero {
+    background: linear-gradient(135deg, #1a0a00, #0f0f0f);
+    border-top: 4px solid #ff6d00;
+    border-bottom: 1px solid #1e1e1e;
+    padding: 32px 16px;
+    text-align: center;
+  }
+  .rc-hero h2 {
+    font-size: clamp(22px, 6vw, 36px);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+  .rc-hero h2 span { color: #ff6d00; }
+  .rc-hero p {
+    color: #999;
+    font-size: 15px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .rc-wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  /* COMPARISON TABLE */
+  .rc-table {
+    margin: 28px 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .rc-row {
+    display: grid;
+    grid-template-columns: 1fr 80px 1fr;
+    gap: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #222;
+  }
+
+  .rc-bad {
+    background: #140000;
+    padding: 14px 16px;
+    border-right: 1px solid #222;
+  }
+  .rc-bad .rc-method {
+    font-size: 13px;
+    font-weight: 800;
+    color: #ff5252;
+    margin-bottom: 4px;
+  }
+  .rc-bad .rc-amount {
+    font-size: 22px;
+    font-weight: 900;
+    color: #ff5252;
+    margin-bottom: 4px;
+  }
+  .rc-bad p {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+  }
+
+  .rc-vs {
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 900;
+    color: #444;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .rc-good {
+    background: #001400;
+    padding: 14px 16px;
+    border-left: 1px solid #222;
+  }
+  .rc-good .rc-method {
+    font-size: 13px;
+    font-weight: 800;
+    color: #00c853;
+    margin-bottom: 4px;
+  }
+  .rc-good .rc-amount {
+    font-size: 22px;
+    font-weight: 900;
+    color: #00c853;
+    margin-bottom: 4px;
+  }
+  .rc-good p {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+  }
+
+  /* STREET GUIDE */
+  .rc-section {
+    padding: 28px 0 8px;
+    border-top: 1px solid #1e1e1e;
+    margin-top: 16px;
+  }
+  .rc-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .rc-label.orange { color: #ff6d00; }
+  .rc-label.green { color: #00c853; }
+  .rc-label.red { color: #ff5252; }
+  .rc-label.blue { color: #42a5f5; }
+
+  .rc-section h3 {
+    font-size: clamp(18px, 4.5vw, 24px);
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 6px;
+    line-height: 1.2;
+  }
+  .rc-section .rc-sub {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .rc-card {
+    background: #161616;
+    border: 1px solid #252525;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 10px;
+  }
+  .rc-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .rc-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+  .rc-card h4 { font-size: 15px; font-weight: 800; color: #fff; margin-bottom: 3px; }
+  .rc-card p { font-size: 13px; color: #888; line-height: 1.55; }
+
+  .rc-tip {
+    background: #0d1a00;
+    border-left: 3px solid #00c853;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 14px;
+    margin: 10px 0;
+    font-size: 13px;
+    color: #ccc;
+    line-height: 1.6;
+  }
+  .rc-tip strong { color: #00c853; display: block; margin-bottom: 3px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+
+  .rc-warn {
+    background: #1a0000;
+    border-left: 3px solid #ff5252;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 14px;
+    margin: 10px 0;
+    font-size: 13px;
+    color: #ccc;
+    line-height: 1.6;
+  }
+  .rc-warn strong { color: #ff5252; display: block; margin-bottom: 3px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+
+  .rc-script {
+    background: #0a1500;
+    border: 1px solid #1a3000;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin: 10px 0;
+    font-size: 13px;
+    color: #ccc;
+    font-style: italic;
+    line-height: 1.6;
+  }
+  .rc-script strong {
+    font-style: normal;
+    color: #00c853;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .rc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 16px 0;
+  }
+  @media(min-width: 560px) {
+    .rc-grid { grid-template-columns: 1fr 1fr 1fr; }
+  }
+
+  .rc-pill-good {
+    background: #001a00;
+    border: 1px solid rgba(0,200,83,0.3);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    font-size: 13px;
+    color: #ccc;
+  }
+  .rc-pill-good .rc-pill-icon { font-size: 22px; display: block; margin-bottom: 6px; }
+  .rc-pill-good strong { color: #00c853; display: block; margin-bottom: 3px; font-size: 13px; }
+
+  .rc-pill-bad {
+    background: #1a0000;
+    border: 1px solid rgba(255,82,82,0.3);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+  }
+  .rc-pill-bad .rc-pill-icon { font-size: 22px; display: block; margin-bottom: 6px; }
+  .rc-pill-bad strong { color: #ff5252; display: block; margin-bottom: 3px; font-size: 13px; }
+
+  .rc-exit-box {
+    background: linear-gradient(135deg, #001a0a, #0a0a0a);
+    border: 2px solid #00c853;
+    border-radius: 14px;
+    padding: 24px;
+    margin: 28px 0;
+    text-align: center;
+  }
+  .rc-exit-box h3 { font-size: 20px; font-weight: 900; color: #fff; margin-bottom: 8px; }
+  .rc-exit-box p { color: #888; font-size: 14px; margin-bottom: 18px; line-height: 1.6; }
+  .rc-exit-nums {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+  .rc-exit-num {
+    display: block;
+    font-weight: 900;
+    font-size: 15px;
+    padding: 13px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+  }
+  .rc-exit-num.green { background: #00c853; color: #000; }
+  .rc-exit-num.purple { background: #7b2ff7; color: #fff; }
+  .rc-exit-num.blue { background: #1565c0; color: #fff; }
+
+  .rc-divider-end {
+    border: none;
+    border-top: 1px solid #1e1e1e;
+    margin: 32px 0 0;
+  }
+</style>
+
+<div id="reality-check">
+  <div class="rc-hero">
+    <h2>Still on your phone<br><span>at 2am?</span></h2>
+    <p>Reddit won't pay. Snapchat won't save you. Here's what actually puts money in your hand — and what gets you off the street for good.</p>
+  </div>
+
+  <div class="rc-wrap">
+
+    <!-- THE HONEST COMPARISON -->
+    <div class="rc-section" style="border-top:none; padding-top:24px;">
+      <div class="rc-label orange">The Real Numbers</div>
+      <h3>What Actually Makes Money</h3>
+      <p class="rc-sub">Honest comparison. No judgment. Just facts.</p>
+
+      <div class="rc-table">
+
+        <div class="rc-row">
+          <div class="rc-bad">
+            <div class="rc-method">❌ Reddit Begging</div>
+            <div class="rc-amount">£0</div>
+            <p>Almost no one sends money. Scammers will take your details instead. You lose time, dignity, and data.</p>
+          </div>
+          <div class="rc-vs">VS</div>
+          <div class="rc-good">
+            <div class="rc-method">✅ Street Begging</div>
+            <div class="rc-amount">£20–80</div>
+            <p>Real cash. Today. Good pitch, daytime, honest sign = realistic daily amount.</p>
+          </div>
+        </div>
+
+        <div class="rc-row">
+          <div class="rc-bad">
+            <div class="rc-method">❌ Snapchat / OnlyFans Cold</div>
+            <div class="rc-amount">£0–5</div>
+            <p>Without an existing audience it earns almost nothing. Dangerous. Permanent. Exploitative platforms take 20-80%.</p>
+          </div>
+          <div class="rc-vs">VS</div>
+          <div class="rc-good">
+            <div class="rc-method">✅ Call Refuge Tonight</div>
+            <div class="rc-amount">Free bed</div>
+            <p>Warm. Safe. Fed. Starts the actual exit from this situation. 0808 2000 247 — works right now.</p>
+          </div>
+        </div>
+
+        <div class="rc-row">
+          <div class="rc-bad">
+            <div class="rc-method">❌ Waiting for someone online to help</div>
+            <div class="rc-amount">Never</div>
+            <p>The person who will "just send you £200" does not exist on Reddit. They exist in scam scripts.</p>
+          </div>
+          <div class="rc-vs">VS</div>
+          <div class="rc-good">
+            <div class="rc-method">✅ Outside Tesco 10am tomorrow</div>
+            <div class="rc-amount">£30–60</div>
+            <p>Real people. Real cash. Real result. Uncomfortable but it works and it's legal.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- STREET BEGGING GUIDE -->
+    <div class="rc-section">
+      <div class="rc-label orange">Practical Guide</div>
+      <h3>How to Beg Properly</h3>
+      <p class="rc-sub">If you're going to do it — do it right. This is how it actually works.</p>
+
+      <div class="rc-tip">
+        <strong>💡 Legal status 2026</strong>
+        The Vagrancy Act 1824 is being scrapped Spring 2026. Begging is technically still an offence but there were only 79 prosecutions in all of England in 2023. Aggressive begging near cashpoints is still being made illegal. Quiet, honest begging outside a supermarket — very low risk. Don't block doorways. Don't approach people. Sit. Sign. Wait.
+      </div>
+
+      <div class="rc-card">
+        <div class="rc-card-top">
+          <span class="rc-icon">📍</span>
+          <div><h4>Where to Pitch</h4></div>
+        </div>
+        <p>Outside a busy supermarket (Tesco, Sainsbury's, Aldi). Train station entrance. Busy high street near a cash machine but not blocking it. Market days. Weekend afternoons. Avoid: shopping centre private land (they'll move you), pub doorways, cashpoint queues.</p>
+      </div>
+
+      <div class="rc-card">
+        <div class="rc-card-top">
+          <span class="rc-icon">🪧</span>
+          <div><h4>The Sign</h4></div>
+        </div>
+        <p>Handwritten on cardboard. Specific and honest beats vague every time. Don't write "anything helps." Write what you actually need.</p>
+        <div class="rc-script">
+          <strong>📋 Signs that work:</strong>
+          "Homeless. Trying to save for a deposit. Any help gratefully received."<br><br>
+          "Sleeping in my car. Need food tonight. God bless."<br><br>
+          "Just need bus fare and a hot meal. Thank you."
+        </div>
+        <p>Specific. Honest. Not aggressive. Not dramatic. People give to real humans with real situations.</p>
+      </div>
+
+      <div class="rc-card">
+        <div class="rc-card-top">
+          <span class="rc-icon">🐕</span>
+          <div><h4>The Dog Factor</h4></div>
+        </div>
+        <p>Having a dog increases donations significantly — people worry about the animal and give more. If you have a pet, bring them. Keep them comfortable, watered, and calm. Never use an animal as a prop — people can tell.</p>
+      </div>
+
+      <div class="rc-card">
+        <div class="rc-card-top">
+          <span class="rc-icon">🕙</span>
+          <div><h4>Timing</h4></div>
+        </div>
+        <p>10am–4pm weekdays. Saturday mornings are best. Avoid evenings — drunk people are unpredictable. Avoid Mondays — people are skint after the weekend. Lunch hour outside offices in town centres is good. Move pitches if one isn't working after 2 hours.</p>
+      </div>
+
+      <div class="rc-card">
+        <div class="rc-card-top">
+          <span class="rc-icon">💳</span>
+          <div><h4>Contactless Giving is Rising</h4></div>
+        </div>
+        <p>More people carry no cash now. Some UK cities have contactless giving terminals for homeless people — worth finding if your town has one. The Big Issue also operates a contactless system. Otherwise a simple handwritten sign still works — people often go to a cashpoint if they want to give but have no cash.</p>
+      </div>
+
+      <div class="rc-warn">
+        <strong>⚠️ Stay safe</strong>
+        Never beg alone at night. Never accept lifts. Never let anyone take you somewhere "to get the money." Never give your phone number to strangers offering help. If someone makes you uncomfortable — move. Your safety matters more than the pitch.
+      </div>
+    </div>
+
+    <!-- WHAT DOESN'T WORK -->
+    <div class="rc-section">
+      <div class="rc-label red">Don't Waste Time On These</div>
+      <h3>What Doesn't Work</h3>
+      <p class="rc-sub">Honest. Because wasting a week on a dead end when you're homeless is dangerous.</p>
+
+      <div class="rc-grid">
+        <div class="rc-pill-bad">
+          <span class="rc-pill-icon">📱</span>
+          <strong>Reddit Begging</strong>
+          Almost always £0. Scammers everywhere.
+        </div>
+        <div class="rc-pill-bad">
+          <span class="rc-pill-icon">👻</span>
+          <strong>Snapchat Requests</strong>
+          Predators. Dangerous. Rarely pays.
+        </div>
+        <div class="rc-pill-bad">
+          <span class="rc-pill-icon">💸</span>
+          <strong>GoFundMe Cold</strong>
+          No audience = no shares = no money.
+        </div>
+        <div class="rc-pill-bad">
+          <span class="rc-pill-icon">🏦</span>
+          <strong>Payday Loans</strong>
+          Trap. Always makes it worse.
+        </div>
+        <div class="rc-pill-bad">
+          <span class="rc-pill-icon">🎰</span>
+          <strong>Gambling to Fix It</strong>
+          Never works. Ever.
+        </div>
+        <div class="rc-pill-bad">
+          <span class="rc-pill-icon">⏳</span>
+          <strong>Waiting for it to sort itself</strong>
+          It won't. Act today.
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT ACTUALLY WORKS TODAY -->
+    <div class="rc-section">
+      <div class="rc-label green">Actually Works</div>
+      <h3>What Gets You Money or Help Today</h3>
+      <p class="rc-sub">Not next week. Today.</p>
+
+      <div class="rc-grid">
+        <div class="rc-pill-good">
+          <span class="rc-pill-icon">🛒</span>
+          <strong>Outside Tesco 10am</strong>
+          £20-80 realistic. Cash in hand.
+        </div>
+        <div class="rc-pill-good">
+          <span class="rc-pill-icon">🍱</span>
+          <strong>Community Fridge</strong>
+          Free food. No referral. Now.
+        </div>
+        <div class="rc-pill-good">
+          <span class="rc-pill-icon">☕</span>
+          <strong>Salvation Army</strong>
+          Free hot meal. Walk in.
+        </div>
+        <div class="rc-pill-good">
+          <span class="rc-pill-icon">📱</span>
+          <strong>OLIO App</strong>
+          Free food from neighbours. Right now.
+        </div>
+        <div class="rc-pill-good">
+          <span class="rc-pill-icon">💜</span>
+          <strong>Refuge 0808 2000 247</strong>
+          Free bed tonight if fleeing DV.
+        </div>
+        <div class="rc-pill-good">
+          <span class="rc-pill-icon">🏠</span>
+          <strong>Shelter 0808 800 4444</strong>
+          Emergency options. Tonight.
+        </div>
+      </div>
+    </div>
+
+    <!-- THE EXIT -->
+    <div class="rc-exit-box">
+      <h3>The Only Real Exit</h3>
+      <p>Street begging buys you today. It won't buy you a life. The exit is a key worker, a refuge bed, a council priority application. Say these exact words to any service: <strong style="color:#00c853;">"I am sleeping in my car / on the street."</strong> That phrase unlocks priority support that vague requests don't.</p>
+      <div class="rc-exit-nums">
+        <a href="tel:08088004444" class="rc-exit-num green">📞 Shelter — 0808 800 4444</a>
+        <a href="tel:08082000247" class="rc-exit-num purple">📞 Refuge (DV) — 0808 2000 247</a>
+        <a href="https://www.crisis.org.uk/get-help/" class="rc-exit-num blue" target="_blank" rel="noopener noreferrer">🏠 Crisis.org.uk — Find Help Near You</a>
+      </div>
+    </div>
+
+  </div><!-- end rc-wrap -->
+
+  <hr class="rc-divider-end">
+</div><!-- end reality-check -->
+
+<!-- ============================================================
+     END OF REALITY CHECK BLOCK
+     ============================================================ -->
     <!-- FOOD TONIGHT -->
     <div class="ct-section">
       <div class="ct-label green">Food Tonight</div>
